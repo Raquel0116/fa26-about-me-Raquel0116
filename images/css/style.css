@@ -15,7 +15,7 @@ h1 {
 
 h2 {
     color: #684324;
-    border-bottom: 2px solid #76546a;
+    border-bottom: 2px solid #762d5f;
     padding-bottom: 5px;
 }
 
@@ -31,12 +31,6 @@ a {
 a:hover {
     color: #a16c91;
 }
-
-main {
-    max-width: 900px;
-    margin: 0 auto;
-}
-
 footer {
     background-color: #76546a;
     color: #ffffff;
@@ -44,54 +38,49 @@ footer {
     padding: 15px;
     margin-top: 30px;
 }
+/* Music Picks Table */
 
-.hobbies {
-    background-color: #ffffff;
-    padding: 20px;
-    margin: 25px auto;
-    border-radius: 10px;
-    max-width: 850px;
-    box-sizing: border-box;
-}
-.hobbies ul {
-    padding-left: 25px;
-}
-.hobbies li {
-    margin-bottom: 8px;
+#music {
+    margin-top: 40px;
 }
 
-/* Photo Gallery */
-.gallery {
-    background-color: #ffffff;
-    padding: 25px;
-    margin: 30px auto;
-    max-width: 850px;
-    border: 2px solid #76546a;
-    border-radius: 12px;
-    box-sizing: border-box;
+#music p {
+    max-width: 750px;
 }
 
-.gallery figure {
-    margin: 25px auto;
-    padding: 15px;
-    text-align: center;
-    background-color: #f3eee9;
-    border-radius: 10px;
-}
-
-.gallery img {
+table {
     width: 100%;
-    max-width: 640px;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-    border-radius: 8px;
-}
-
-.gallery figcaption {
-    padding: 10px;
-    color: #684324;
+    border-collapse: collapse;
+    margin: 25px 0;
+    background-color: #fffaf5;
+    color: #292929;
     font-size: 15px;
 }
 
+caption {
+    caption-side: bottom;
+    padding: 12px;
+    color: #684324;
+    font-size: 13px;
+    text-align: left;
+}
 
+th {
+    background-color: #76546a;
+    color: white;
+    padding: 14px 10px;
+    text-align: left;
+}
+
+td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #d8c9d0;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0e6eb;
+}
+
+tbody tr:hover {
+    background-color: #e4d3df;
+}
