@@ -118,6 +118,85 @@
             Visit RVCC
         </a>
     </p>
+<!-- Contact Form -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to get in touch? Send me a message below!</p>
+
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+
+
+        <!-- Web3Forms Settings -->
+        <input type="hidden" name="access_key" value="77e08299-a4d4-4584-a4c0-eec9a7569582">
+        <input type="hidden" name="subject" value="New message from Raquel's About Me page">
+        <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-Raquel0116/thanks.html">
+
+
+        <fieldset>
+            <legend>Contact Form</legend>
+
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+
+            <label for="phone-type">Type of Phone:</label>
+            <select id="phone-type" name="phone_type">
+                <option value="">Select a phone type</option>
+                <option value="Mobile">Mobile</option>
+                <option value="Home">Home</option>
+                <option value="Work">Work</option>
+            </select>
+
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+
+
+            <p>Would you like a follow-up?</p>
+
+
+            <ul>
+                <li>
+                    <label>
+                        <input type="radio" name="followup" value="Yes">
+                        Yes
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="radio" name="followup" value="No">
+                        No
+                    </label>
+                </li>
+            </ul>
+
+
+            <!-- CAPTCHA -->
+            <div data-class="h-captcha" data-captcha="true"></div>
+
+
+            <button type="submit">Send Message</button>
+
+
+        </fieldset>
+    </form>
+</section>
+<!-- End Contact Form -->
+
+
+<script src="https://web3forms.com/client/script.js" async defer></script>
+</body>
+</html>
 
     <footer>
         <p>Created by Raquel | Copyright 2026</p>
