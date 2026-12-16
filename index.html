@@ -14,10 +14,61 @@
 
 <body>
     <h1>About Me</h1>
+<h1>What's up! I'm Raquel Pereira.</h1>
 
-    <p>Hi! My name is Raquel.</p>
+<p>Welcome to my little corner of the internet! This is where I get to share a little about myself, the things I enjoy, and some of my favorite interests.</p>
 
-    <h2>My Hobbies</h2>
+<section id="bio">
+    <h2>A Little About Me</h2>
+
+    <p>
+        I'm Raquel, and I wanted this website to be a place where my personality
+        and interests could come together. I enjoy discovering new things,
+        spending time with the people closest to me, and finding little ways
+        to express myself. Music is also a big part of my everyday life, which
+        is why I included a section dedicated to the songs I keep coming back
+        to. If you make it to THE ROTATION, just remember: don't touch the aux.
+    </p>
+
+    <p>
+        I also enjoy sharing things I love with the people around me. Whether
+        it's making something homemade, finding a unique thrift-store piece,
+        or putting someone onto a song, I like having little interests that
+        make everyday life more enjoyable. This website brings some of those
+        interests together in one place.
+    </p>
+</section>
+
+<section id="hobbies">
+    <h2>Things I Enjoy</h2>
+
+    <h3>Baking</h3>
+    <p>
+        Baking is one of my favorite ways to spend my free time. I especially
+        enjoy making desserts from Brazil, including pavê and brigadeiro.
+        I love having those familiar flavors around, but I'm also always open
+        to trying something different. Sometimes I ask my boyfriend, friends,
+        or family what they want me to make. Chocolate chip cookies and
+        Dubai chocolate brownies are a couple of the requests I've enjoyed
+        making. I like that baking gives me a chance to make something that
+        other people can enjoy too.
+    </p>
+
+    <h3>Thrifting</h3>
+    <p>
+        Another hobby of mine is thrifting. I especially look for vintage
+        purses, jeans, and other pieces that have their own character.
+        I enjoy finding things that feel different from what I see everywhere
+        else. You never really know what you're going to find, which makes
+        looking through thrift stores part of the fun. I like the idea of
+        finding something unique and giving it a place in my own style.
+    </p>
+</section>
+
+<img src="images/hobby.jpg"
+     alt="Raquel and her siblings sledding together"
+     class="profile-photo">
+
     <p>I enjoy baking and thrifting in my free time.</p>
 <section id="music">
     <h2>THE ROTATION</h2>
@@ -118,9 +169,88 @@
             Visit RVCC
         </a>
     </p>
+<!-- Contact Form -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to get in touch? Send me a message below!</p>
 
-    <footer>
-        <p>Created by Raquel | Copyright 2026</p>
-    </footer>
+
+    <form action="https://api.web3forms.com/submit" method="POST">
+
+
+        <!-- Web3Forms Settings -->
+        <input type="hidden" name="access_key" value="77e08299-a4d4-4584-a4c0-eec9a7569582">
+        <input type="hidden" name="subject" value="New message from Raquel's About Me page">
+        <input type="hidden" name="redirect" value="https://rvcc-grid.github.io/fa26-about-me-Raquel0116/thanks.html">
+
+
+        <fieldset>
+            <legend>Contact Form</legend>
+
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+
+            <label for="phone-type">Type of Phone:</label>
+            <select id="phone-type" name="phone_type">
+                <option value="">Select a phone type</option>
+                <option value="Mobile">Mobile</option>
+                <option value="Home">Home</option>
+                <option value="Work">Work</option>
+            </select>
+
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+
+
+            <p>Would you like a follow-up?</p>
+
+
+            <ul>
+                <li>
+                    <label>
+                        <input type="radio" name="followup" value="Yes">
+                        Yes
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="radio" name="followup" value="No">
+                        No
+                    </label>
+                </li>
+            </ul>
+
+
+            <!-- CAPTCHA -->
+            <div data-class="h-captcha" data-captcha="true"></div>
+
+
+            <button type="submit">Send Message</button>
+
+
+        </fieldset>
+    </form>
+</section>
+<!-- End Contact Form -->
+<!-- End Contact Form -->
+
+<footer>
+    <p>Created by Raquel | Copyright 2026</p>
+</footer>
+
+<script src="https://web3forms.com/client/script.js" async defer></script>
+
 </body>
 </html>
+
